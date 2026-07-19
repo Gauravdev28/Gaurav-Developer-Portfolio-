@@ -94,9 +94,33 @@ export const projects: Project[] = [
 
 export const timeline = [
   {
+    year: "2025",
+    title: "B.Tech AI & ML — ITM University Gwalior",
+    body: "Started undergraduate B.Tech journey focused on intelligent systems and software engineering.",
+    tag: "Education",
+  },
+  {
+    year: "Jan 2026",
+    title: "Campus Outreach Intern — Pregrad",
+    body: "Represented the platform, coordinated tech events, and connected student builders to learning tracks.",
+    tag: "Internship",
+  },
+  {
     year: "Jun 2026",
     title: "Introduction to Generative AI — Skill India",
     body: "Completed professional certification covering foundational LLM architectures, prompt structuring, and applied generative tools.",
+    tag: "Certification",
+  },
+  {
+    year: "2026",
+    title: "Python Programming Certificate — Reliance",
+    body: "Completed professional training covering core Python variables, operations, functions, and standard libraries.",
+    tag: "Certification",
+  },
+  {
+    year: "2026",
+    title: "CISCO Python Essentials I",
+    body: "Earned professional certification validating core Python syntax, algorithms, and procedural scripting structures.",
     tag: "Certification",
   },
   {
@@ -107,21 +131,15 @@ export const timeline = [
   },
   {
     year: "2026",
-    title: "CISCO Python Essentials I",
-    body: "Earned professional certification validating core Python syntax, algorithms, and procedural scripting structures.",
+    title: "How to Build Your First AI Agent with ChatGPT — LinkedIn Learning",
+    body: "Acquired design foundations for interactive prompt flows, persona setups, and autonomous agent loops.",
     tag: "Certification",
   },
   {
-    year: "Jan 2026",
-    title: "Campus Outreach Intern — Pregrad",
-    body: "Represented the platform, coordinated tech events, and connected student builders to learning tracks.",
-    tag: "Internship",
-  },
-  {
-    year: "2025",
-    title: "B.Tech AI & ML — ITM University Gwalior",
-    body: "Started undergraduate B.Tech journey focused on intelligent systems and software engineering.",
-    tag: "Education",
+    year: "2026",
+    title: "AI Tools Workshop — BE10x",
+    body: "Participated in workflow automation training to boost developer speed with modern productivity tools.",
+    tag: "Workshop",
   },
 ];
 
