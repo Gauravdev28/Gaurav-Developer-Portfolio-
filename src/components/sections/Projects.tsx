@@ -39,7 +39,7 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
 
   return (
     <Card3D maxTilt={7} className="rounded-3xl">
-      <div className="group relative overflow-hidden rounded-3xl border border-white/5 bg-white/[0.01] p-6 h-full flex flex-col justify-between transition-all duration-300 hover:border-emerald-500/20 hover:bg-white/[0.03] hover:shadow-[0_24px_50px_-20px_rgba(0,0,0,0.6)]">
+      <div className="group relative overflow-hidden rounded-3xl border border-white/5 bg-white/[0.01] p-5 sm:p-6 h-full flex flex-col justify-between transition-all duration-300 hover:border-emerald-500/20 hover:bg-white/[0.03] hover:shadow-[0_24px_50px_-20px_rgba(0,0,0,0.6)]">
         
         {/* Holographic Glowing Backdrop Spot on hover */}
         <div
@@ -53,12 +53,12 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
         <div className="absolute left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-[var(--neon-blue)] to-transparent opacity-0 group-hover:opacity-100 group-hover:animate-card-scan pointer-events-none" />
 
         {/* Giant wireframe index number in the top-right corner */}
-        <span className="absolute -top-4 -right-2 font-display text-[7.5rem] font-extrabold leading-none text-foreground/[0.02] tracking-tighter group-hover:text-foreground/[0.04] transition-colors pointer-events-none select-none">
+        <span className="absolute -top-3 -right-1 font-display text-[4.5rem] sm:text-[7.5rem] font-extrabold leading-none text-foreground/[0.02] tracking-tighter group-hover:text-foreground/[0.04] transition-colors pointer-events-none select-none">
           0{index + 1}
         </span>
 
         {/* Card header & body */}
-        <div className="flex flex-col gap-4 relative z-10">
+        <div className="flex flex-col gap-3.5 sm:gap-4 relative z-10">
           {/* Header row metadata */}
           <div className="flex items-center justify-between">
             <span className="font-mono text-xs text-foreground/45">
@@ -71,7 +71,7 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
 
           {/* Title and tagline */}
           <div>
-            <h4 className="font-display text-xl font-bold tracking-tight text-foreground/90 group-hover:text-foreground transition-colors">
+            <h4 className="font-display text-lg sm:text-xl font-bold tracking-tight text-foreground/90 group-hover:text-foreground transition-colors">
               {project.title}
             </h4>
             <p className="mt-0.5 text-xs text-[color:var(--neon-cyan)] font-medium">
@@ -98,18 +98,18 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
         </div>
 
         {/* Card links & actions footer */}
-        <div className="flex items-center gap-3 pt-6 mt-6 border-t border-white/[0.04] relative z-10">
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-5 mt-5 sm:pt-6 sm:mt-6 border-t border-white/[0.04] relative z-10">
           {hasLink ? (
             <a
               href={project.live}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-xs font-semibold text-[color:var(--card)] hover:bg-white/90 transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs font-semibold text-[color:var(--card)] hover:bg-white/90 transition-colors"
             >
               Live Demo <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
           ) : (
-            <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/5 border border-white/10 px-4 py-2 text-xs font-medium text-foreground/45 cursor-default">
+            <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/5 border border-white/10 px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs font-medium text-foreground/45 cursor-default">
               Conceptual
             </span>
           )}
@@ -119,7 +119,7 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
               href={project.repo}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-medium text-foreground/80 hover:bg-white/[0.08] transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs font-medium text-foreground/80 hover:bg-white/[0.08] transition-colors"
             >
               <Github className="h-3.5 w-3.5" /> Source
             </a>

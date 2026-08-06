@@ -38,15 +38,15 @@ export function Navbar() {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? "py-3" : "py-5"
+        scrolled ? "py-2.5 sm:py-3 backdrop-blur-md bg-background/30 border-b border-white/[0.04]" : "py-3.5 sm:py-5"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="#home" className="group flex items-center gap-2.5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl hairline bg-foreground/[0.04]">
-            <span className="font-display text-sm font-bold text-gradient">GA</span>
+          <span className="grid h-8.5 w-8.5 sm:h-9 sm:w-9 place-items-center rounded-xl hairline bg-foreground/[0.04]">
+            <span className="font-display text-xs sm:text-sm font-bold text-gradient">GA</span>
           </span>
-          <span className="hidden font-display text-sm font-semibold tracking-tight text-foreground/90 sm:inline">
+          <span className="font-display text-xs sm:text-sm font-semibold tracking-tight text-foreground/90">
             {site.name}
           </span>
         </a>
@@ -86,17 +86,17 @@ export function Navbar() {
         <button
           aria-label="Toggle menu"
           onClick={() => setOpen((v) => !v)}
-          className="grid h-10 w-10 place-items-center rounded-xl hairline bg-foreground/[0.04] md:hidden"
+          className="grid h-9 w-9 sm:h-10 sm:w-10 place-items-center rounded-xl hairline bg-foreground/[0.04] md:hidden"
         >
           <div className="flex flex-col gap-1.5">
             <span
-              className={`h-0.5 w-5 bg-foreground transition-transform ${open ? "translate-y-2 rotate-45" : ""}`}
+              className={`h-0.5 w-4.5 bg-foreground transition-transform ${open ? "translate-y-2 rotate-45" : ""}`}
             />
             <span
-              className={`h-0.5 w-5 bg-foreground transition-opacity ${open ? "opacity-0" : ""}`}
+              className={`h-0.5 w-4.5 bg-foreground transition-opacity ${open ? "opacity-0" : ""}`}
             />
             <span
-              className={`h-0.5 w-5 bg-foreground transition-transform ${open ? "-translate-y-2 -rotate-45" : ""}`}
+              className={`h-0.5 w-4.5 bg-foreground transition-transform ${open ? "-translate-y-2 -rotate-45" : ""}`}
             />
           </div>
         </button>
@@ -106,7 +106,7 @@ export function Navbar() {
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mx-4 mt-3 rounded-2xl glass-strong p-4 md:hidden"
+          className="mx-4 mt-2.5 rounded-2xl glass-strong p-3.5 shadow-2xl backdrop-blur-2xl md:hidden"
         >
           <nav className="flex flex-col gap-1">
             {nav.map((item) => (

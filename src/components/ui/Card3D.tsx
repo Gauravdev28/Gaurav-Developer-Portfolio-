@@ -29,6 +29,7 @@ export function Card3D({ children, className = "", maxTilt = 12 }: Card3DProps) 
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (!cardRef.current) return;
+    if (typeof window !== "undefined" && !window.matchMedia("(hover: hover)").matches) return;
     const rect = cardRef.current.getBoundingClientRect();
     const mouseX = (e.clientX - rect.left) / rect.width;
     const mouseY = (e.clientY - rect.top) / rect.height;
@@ -37,6 +38,7 @@ export function Card3D({ children, className = "", maxTilt = 12 }: Card3DProps) 
   };
 
   const handleMouseEnter = () => {
+    if (typeof window !== "undefined" && !window.matchMedia("(hover: hover)").matches) return;
     setHovered(true);
   };
 

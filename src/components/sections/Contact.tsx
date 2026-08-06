@@ -39,7 +39,7 @@ export function Contact() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <SectionLabel kicker="05 — Contact" title="Let's build something memorable" />
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-[1fr_1.2fr]">
+        <div className="mt-8 sm:mt-12 grid gap-6 lg:grid-cols-[1fr_1.2fr]">
           <motion.aside
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -48,13 +48,13 @@ export function Contact() {
             className="relative"
           >
             <Card3D maxTilt={6}>
-              <div className="rounded-3xl glass-strong p-6 sm:p-8 h-full">
-            <h3 className="font-display text-xl font-semibold">Reach out</h3>
-            <p className="mt-2 text-sm text-foreground/65">
+              <div className="rounded-3xl glass-strong p-5 sm:p-8 h-full">
+            <h3 className="font-display text-lg sm:text-xl font-semibold">Reach out</h3>
+            <p className="mt-1.5 text-xs sm:text-sm text-foreground/65">
               Internships, collaborations or just to say hi — I usually respond within a day.
             </p>
 
-            <div className="mt-6 space-y-2">
+            <div className="mt-5 sm:mt-6 space-y-2">
               <ContactLink href={`mailto:${site.email}`} icon={Mail} label="Email" value={site.email} />
               <ContactLink href={site.linkedin} icon={Linkedin} label="LinkedIn" value="Connect with me" />
               <ContactLink href={site.github} icon={Github} label="GitHub" value={`@${site.githubUser}`} />
@@ -62,7 +62,7 @@ export function Contact() {
 
             <a
               href={site.resumeUrl}
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[var(--neon-blue)] to-[var(--neon-purple)] px-5 py-3 text-sm font-semibold text-white"
+              className="mt-5 sm:mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[var(--neon-blue)] to-[var(--neon-purple)] px-5 py-3 text-xs sm:text-sm font-semibold text-white"
             >
               <Download className="h-4 w-4" /> Download Resume
             </a>
@@ -79,13 +79,13 @@ export function Contact() {
             className="relative"
           >
             <Card3D maxTilt={6}>
-              <div className="rounded-3xl glass p-6 sm:p-8 h-full">
-            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="rounded-3xl glass p-5 sm:p-8 h-full">
+            <div className="grid gap-3.5 sm:gap-4 sm:grid-cols-2">
               <Field label="Name" error={errors.name?.message}>
                 <input
                   {...register("name", { required: true })}
                   placeholder="Jane Doe"
-                  className="w-full rounded-xl bg-foreground/5 px-4 py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
+                  className="w-full rounded-xl bg-foreground/5 px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
                 />
               </Field>
               <Field label="Email" error={errors.email?.message}>
@@ -93,17 +93,17 @@ export function Contact() {
                   type="email"
                   {...register("email", { required: true })}
                   placeholder="jane@company.com"
-                  className="w-full rounded-xl bg-foreground/5 px-4 py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
+                  className="w-full rounded-xl bg-foreground/5 px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
                 />
               </Field>
             </div>
-            <div className="mt-4">
+            <div className="mt-3.5 sm:mt-4">
               <Field label="Message" error={errors.message?.message}>
                 <textarea
-                  rows={5}
+                  rows={4}
                   {...register("message", { required: true })}
                   placeholder="What would you like to build?"
-                  className="w-full resize-none rounded-xl bg-foreground/5 px-4 py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
+                  className="w-full resize-none rounded-xl bg-foreground/5 px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm outline-none ring-1 ring-inset ring-foreground/10 transition-all focus:ring-[var(--neon-cyan)]/50"
                 />
               </Field>
             </div>
@@ -111,7 +111,7 @@ export function Contact() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[var(--neon-blue)] to-[var(--neon-purple)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:scale-[1.02] disabled:opacity-60"
+              className="mt-4 sm:mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[var(--neon-blue)] to-[var(--neon-purple)] px-5 py-3 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-[1.02] disabled:opacity-60"
             >
               {sent ? <CheckCircle2 className="h-4 w-4" /> : <Send className="h-4 w-4" />}
               {sent ? "Email opened" : "Send message"}

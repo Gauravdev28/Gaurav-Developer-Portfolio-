@@ -17,17 +17,17 @@ export function Skills() {
   return (
     <section id="skills" className="relative section-pad">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="flex flex-wrap items-end justify-between gap-6">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
           <SectionLabel
             kicker="02 — Toolkit"
             title="Tools I reach for — and the ones I'm sharpening."
           />
-          <div className="flex flex-wrap gap-1 rounded-full hairline bg-foreground/[0.03] p-1">
+          <div className="flex w-full sm:w-auto overflow-x-auto no-scrollbar gap-1 rounded-2xl sm:rounded-full hairline bg-foreground/[0.03] p-1 shrink-0 pb-1 sm:pb-1">
             {GROUPS.map((g) => (
               <button
                 key={g}
                 onClick={() => setGroup(g)}
-                className={`rounded-full px-3 py-1.5 text-xs font-medium transition-all ${
+                className={`rounded-full px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-all ${
                   group === g
                     ? "bg-foreground/[0.08] text-foreground"
                     : "text-foreground/55 hover:text-foreground/85"
@@ -41,7 +41,7 @@ export function Skills() {
 
         <motion.div
           layout
-          className="mt-12 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-8 sm:mt-12 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3"
         >
           {visible.map((s, i) => (
             <SkillCard key={s.name} skill={s} index={i} />
@@ -81,7 +81,7 @@ function SkillCard({ skill, index }: { skill: (typeof skills)[number]; index: nu
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-40px" }}
         transition={{ delay: index * 0.03, duration: 0.4 }}
-        className="group relative overflow-hidden rounded-2xl border border-white/5 bg-white/[0.01] p-6 transition-all duration-300 hover:border-white/15 hover:bg-white/[0.03] h-full flex flex-col justify-between"
+        className="group relative overflow-hidden rounded-2xl border border-white/5 bg-white/[0.01] p-4.5 sm:p-6 transition-all duration-300 hover:border-white/15 hover:bg-white/[0.03] h-full flex flex-col justify-between"
       >
         {/* Glowing background spotlight on hover */}
         <div
