@@ -80,7 +80,7 @@ function ProjectGridCard({ project, index }: ProjectGridCardProps) {
           </div>
 
           {/* Project description */}
-          <p className="text-[13px] leading-relaxed text-foreground/60 line-clamp-3">
+          <p className="text-[13px] leading-relaxed text-foreground/60">
             {project.description}
           </p>
 

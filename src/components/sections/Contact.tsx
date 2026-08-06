@@ -158,9 +158,9 @@ function ContactLink({
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl glass transition-shadow group-hover:glow-blue">
         <Icon className="h-4 w-4 text-[var(--neon-cyan)]" />
       </span>
-      <span className="min-w-0">
+      <span className="min-w-0 flex-1">
         <span className="block text-[11px] uppercase tracking-wider text-foreground/45">{label}</span>
-        <span className="block truncate text-sm text-foreground/90">{value}</span>
+        <span className="block text-xs sm:text-sm text-foreground/90 break-all leading-snug">{value}</span>
       </span>
     </a>
   );

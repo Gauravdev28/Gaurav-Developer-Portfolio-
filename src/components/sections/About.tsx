@@ -53,7 +53,7 @@ export function About() {
                 </div>
                 <div className="min-w-0">
                   <div className="font-display text-sm sm:text-base font-semibold">{site.name}</div>
-                  <div className="truncate text-xs text-foreground/55">
+                  <div className="text-xs text-foreground/55 leading-tight">
                     {site.role} · {site.location}
                   </div>
                 </div>
@@ -109,13 +109,13 @@ function InfoRow({
 }) {
   return (
     <Card3D maxTilt={8}>
-      <div className="flex min-w-0 items-center gap-3 rounded-2xl hairline bg-foreground/[0.02] p-3 sm:p-3.5 transition-colors hover:bg-foreground/[0.04] h-full">
-        <span className="grid h-8 w-8 sm:h-9 sm:w-9 shrink-0 place-items-center rounded-lg bg-foreground/[0.05]">
+      <div className="flex min-w-0 items-start sm:items-center gap-3 rounded-2xl hairline bg-foreground/[0.02] p-3 sm:p-3.5 transition-colors hover:bg-foreground/[0.04] h-full">
+        <span className="grid h-8 w-8 sm:h-9 sm:w-9 shrink-0 place-items-center rounded-lg bg-foreground/[0.05] mt-0.5 sm:mt-0">
           <Icon className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-[var(--neon-cyan)]" />
         </span>
-        <div className="min-w-0">
+        <div className="min-w-0 flex-1">
           <div className="text-[9px] sm:text-[10px] uppercase tracking-wider text-foreground/45">{label}</div>
-          <div className="truncate text-xs sm:text-sm text-foreground/90">{value}</div>
+          <div className="text-xs sm:text-sm text-foreground/90 leading-snug break-words">{value}</div>
         </div>
       </div>
     </Card3D>
