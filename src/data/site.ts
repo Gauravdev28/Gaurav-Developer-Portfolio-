@@ -63,6 +63,7 @@ export type Project = {
   repo: string;
   accent: string;
   year: string;
+  status?: string;
 };
 
 export const projects: Project[] = [
@@ -89,6 +90,45 @@ export const projects: Project[] = [
     repo: "#",
     accent: "from-teal-400/20 to-cyan-600/10",
     year: "2025",
+  },
+  {
+    title: "Brain Tumor AI",
+    tagline: "Explainable MRI classification & segmentation",
+    description: "An academic research prototype for multi-class brain tumor classification and lesion segmentation from T1-CE MRI, combining Attention U-Net ROI localization with a hybrid EfficientNet/ViT classifier and explainability heatmaps. Not a clinical diagnostic device.",
+    challenge: "Building a patient-level evaluation pipeline that keeps MRI slices from the same patient together and makes model outputs easier to inspect.",
+    learning: "Combining segmentation, hybrid image classification, patient-level aggregation, and visual explainability in one research workflow.",
+    tech: ["Python", "PyTorch", "EfficientNet-B0", "Vision Transformer", "Attention U-Net"],
+    live: "#",
+    repo: "#",
+    accent: "from-violet-400/20 to-fuchsia-600/10",
+    year: "2026",
+    status: "Academic research prototype",
+  },
+  {
+    title: "Consultant App",
+    tagline: "Offline-first student payment management",
+    description: "A requirements and architecture project for managing student payments across schools, coaching institutes, and consultant practices, designed around local-first storage and auditable payment records.",
+    challenge: "Defining reliable payment, refund, and backup flows for an app that must work without a network connection.",
+    learning: "Planning an offline-first Flutter architecture with encrypted local data, precise INR accounting, and an auditable ledger.",
+    tech: ["Flutter", "Dart", "SQLite", "Riverpod", "Material 3"],
+    live: "#",
+    repo: "#",
+    accent: "from-amber-400/20 to-orange-600/10",
+    year: "2026",
+    status: "Architecture phase",
+  },
+  {
+    title: "AI Career Assistant",
+    tagline: "Resume tools, job matching & interview preparation",
+    description: "A career preparation platform with a resume builder, job-description analysis, and explainable ATS scoring to help candidates understand how their experience maps to a role.",
+    challenge: "Making resume and job matching feedback structured, traceable, and useful rather than a single opaque score.",
+    learning: "Building typed React workflows backed by a FastAPI service, secure sessions, and deterministic evaluation rules.",
+    tech: ["React", "TypeScript", "FastAPI", "Python", "ATS Scoring"],
+    live: "#",
+    repo: "#",
+    accent: "from-cyan-400/20 to-blue-600/10",
+    year: "2026",
+    status: "Source available on request",
   },
 ];
 
